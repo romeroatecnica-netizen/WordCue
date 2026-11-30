@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WordCue — Online Word Counter, Characters, Syllables &amp; Text Analyzer</title>
+    <meta
+      name="description"
+      content="Instant 100% client-side online word counter, character limit tracker, Spanish syllable & sinalefa analyzer, silent and voiceover reading time, and text cleaner."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://wordcue.bastelar.com/" />
+
+    <!-- Multilingual hreflang alternates pinned to canonical origin -->
+    <link rel="alternate" hreflang="en" href="https://wordcue.bastelar.com/" />
+    <link rel="alternate" hreflang="es" href="https://wordcue.bastelar.com/?lang=es" />
+    <link rel="alternate" hreflang="fr" href="https://wordcue.bastelar.com/?lang=fr" />
+    <link rel="alternate" hreflang="de" href="https://wordcue.bastelar.com/?lang=de" />
+    <link rel="alternate" hreflang="pt" href="https://wordcue.bastelar.com/?lang=pt" />
+    <link rel="alternate" hreflang="ar" href="https://wordcue.bastelar.com/?lang=ar" />
+    <link rel="alternate" hreflang="hi" href="https://wordcue.bastelar.com/?lang=hi" />
+    <link rel="alternate" hreflang="ru" href="https://wordcue.bastelar.com/?lang=ru" />
+    <link rel="alternate" hreflang="zh" href="https://wordcue.bastelar.com/?lang=zh" />
+    <link rel="alternate" hreflang="ja" href="https://wordcue.bastelar.com/?lang=ja" />
+    <link rel="alternate" hreflang="x-default" href="https://wordcue.bastelar.com/" />
+
+    <!-- OpenGraph & Twitter Cards -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="WordCue" />
+    <meta property="og:url" content="https://wordcue.bastelar.com/" />
+    <meta property="og:title" content="WordCue — Online Word Counter, Characters, Syllables & Text Analyzer" />
+    <meta
+      property="og:description"
+      content="Count words, characters, sentences, Spanish syllables and sinalefas, silent and voiceover reading time, character limits, and repeated words instantly in your browser."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="WordCue — Online Word Counter, Characters, Syllables & Text Analyzer" />
+    <meta
+      name="twitter:description"
+      content="Count words, characters, Spanish syllables and sinalefas, reading times, and text style metrics 100% locally in your browser."
+    />
+
+    <!-- Fonts: Plus Jakarta Sans (Display), DM Sans (Body), JetBrains Mono (Tabular Telemetry) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Google AdSense -->
+    <script
+      async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4319665628083464"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Initial Schema.org JSON-LD (dynamically updated per language by client) -->
+    <script type="application/ld+json" id="wordcue-jsonld">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "WordCue",
+            "url": "https://wordcue.bastelar.com/",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "All",
+            "inLanguage": "en",
+            "description": "100% client-side online word counter, character limits checker, Spanish syllable and sinalefa analyzer, reading and voiceover time calculator, and text cleanup toolkit.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "HowTo",
+            "name": "How to count words, characters, syllables, and reading time with WordCue",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Paste or write your text",
+                "text": "Type or paste any article, script, social post, or poem into the editor."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Review instant counts and limits",
+                "text": "Inspect words, characters with/without spaces, silent and voiceover reading time, and SEO or social limit bars."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Clean, analyze style, and share",
+                "text": "Check Spanish syllables and sinalefas, remove duplicate spaces, spot repeated phrases, or share via WhatsApp and URL hash."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How many words does my text have and is my text sent to a server?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "WordCue counts words, characters, sentences, and paragraphs immediately in your browser. Zero text is sent to any server or AI API."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How are silent reading and voiceover times calculated?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Silent reading defaults to 210 words per minute and voiceover/aloud reading defaults to 140 words per minute, both adjustable to match your speaking pace."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] text-[#0F172A] antialiased selection:bg-[#1E40AF]/15 selection:text-[#1E40AF]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
